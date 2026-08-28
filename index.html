@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>درع الجزيرة | متجر MTA</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar">
+
+<div class="logo">
+  <img src="logo.png" alt="درع الجزيرة">
+    <span>درع الجزيرة</span>
+</div>
+
+    <div class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#store">المتجر</a>
+      <a href="#packages">الباقات</a>
+      <a href="#about">عن السيرفر</a>
+    </div>
+
+
+  </nav>
+
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <div class="shield">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+
+      <h1>درع الجزيرة</h1>
+      <h2>MTA ROLEPLAY SERVER</h2>
+
+      <p>
+        عش أفضل تجربة رول بلاي وانضم إلى عالم درع الجزيرة
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#store" class="btn yellow">
+          <i class="fa-solid fa-cart-shopping"></i>
+          دخول المتجر
+        </a>
+
+        <button class="btn dark" onclick="copyIP()">
+          <i class="fa-solid fa-server"></i>
+          دخول السيرفر
+        </button>
+
+      </div>
+
+      <div class="server-status">
+        <div class="status-dot"></div>
+        <span>السيرفر متصل</span>
+        <strong id="players">0</strong>
+        <small>لاعب</small>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="store" id="store">
+
+    <div class="section-title">
+      <span>المتجر الرسمي</span>
+      <h2>متجر درع الجزيرة</h2>
+      <p>اختر ما يناسبك وطور تجربتك داخل السيرفر</p>
+    </div>
+
+    <div class="products">
+
+      <div class="product">
+        <div class="product-icon">🆔</div>
+        <h3>ايدي مميز</h3>
+        <p>احصل على ايدي مميز السيرفر</p>
+        <div class="price">250 دج</div>
+        <button onclick="buyProduct('VIP', '500 دج')">
+         شراء المنتج
+        </button>
+        فتح تكت في الديسكورد لشراء المنتج
+      </div>
+
+
+      <div class="product">
+        <div class="product-icon">🚗</div>
+        <h3>سيارات</h3>
+        <p>سيارات مميزة وحصرية للاعبين</p>
+        <div class="price">ابتداءً من 150 دج</div>
+
+        <button onclick="buyProduct('سيارة', '300 دج')">
+           شراء المنتج
+        </button>
+       افتح تكت في الديسكورد لشراء المنتج
+      </div>
+
+
+      <div class="product">
+        <div class="product-icon">💰</div>
+        <h3>أموال</h3>
+      </p><احصل على أموال داخل اللعبة</p>
+        <div class="price">200 دج</div>
+
+        <button onclick="buyProduct('أموال', '200 دج')">
+           شراء المنتج
+        </button>
+        فتح تكت في الديسكورد للشراء 
+      </div>
+
+
+      <div class="product">
+        <div class="product-icon">🎁</div>
+        <h3>صندوق الجزيرة</h3>
+        <p>مجموعة جوائز مختارة من قبل ادارة السيرفر</p>
+        <div class="price">450 دج</div>
+
+        <button onclick="buyProduct('صندوق الجزيرة', '150 دج')">
+           شراء المنتج
+        </button>
+        فتح تكت في الديسكورد للشراء 
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="packages" id="packages">
+
+    <div class="section-title">
+      <span>أفضل العروض</span>
+      <h2>الباقات</h2>
+    </div>
+
+    <div class="package-container">
+
+      <div class="package">
+        <h3>الباقة البرونزية</h3>
+
+        <div class="package-price">500 دج</div>
+
+        <ul>
+          <li>✔ VIP لمدة 14 أيام</li>
+          <li>✔ 1,000,000$ داخل اللعبة</li>
+          <li>✔ مميزات إضافية</li>
+        </ul>
+
+        <button onclick="buyProduct('الباقة البرونزية', '500 دج')">
+          شراء الباقة
+        </button>
+         افتح تكت في الديسكورد للشراء 
+      </div>
+
+
+      <div class="package popular">
+
+        <div class="popular-tag">الأكثر طلباً</div>
+
+        <h3>الباقة الذهبية</h3>
+
+        <div class="package-price">750 دج</div>
+
+        <ul>
+          <li>✔ VIP لمدة 30 يوم</li>
+          <li>✔ 3,000,000$ داخل اللعبة</li>
+          <li>✔ سيارة مميزة</li>
+          <li>✔ مميزات حصرية</li>
+        </ul>
+
+        <button onclick="buyProduct('الباقة الذهبية', '1000 دج')">
+          شراء الباقة
+           افتح تكت في الديسكورد للشراء 
+        </button>
+فتح تكت في الديسكورد لشراء المنتج
+      </div>
+
+
+      <div class="package">
+        <h3>الباقة الأسطورية</h3>
+
+        <div class="package-price"> 1000 دج</div>
+
+        <ul>
+          <li>✔ VIP لمدة 60 يوم</li>
+          <li>✔ 5,000,000$ داخل اللعبة</li>
+          <li>✔ سيارة حصرية</li>
+          <li>✔ رتبة خاصة</li>
+        </ul>
+
+        <button onclick="buyProduct('الباقة الأسطورية', '2000 دج')">
+          شراء الباقة
+        </button>
+         افتح تكت في الديسكورد للشراء 
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer id="about">
+
+    <div class="footer-logo">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h2>درع الجزيرة</h2>
+    </div>
+
+    <p>السيرفر الرسمي للعبة Multi Theft Auto</p>
+
+    <div class="footer-bottom">
+      © 2026 درع الجزيرة - جميع الحقوق محفوظة - Palermo
+    </div>
+
+  </footer>
+
+
+  <div class="popup" id="popup">
+
+    <div class="popup-content">
+
+      <i class="fa-solid fa-cart-shopping"></i>
+
+      <h2 id="productName"></h2>
+      <p id="productPrice"></p>
+
+      <button onclick="closePopup()">إغلاق</button>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
